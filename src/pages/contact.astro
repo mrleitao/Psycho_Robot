@@ -48,48 +48,18 @@ import { href } from '../utils/url';
       <h2>What I am open to</h2>
 
       <h3 class="kind">Roles</h3>
-      <p class="intro">
-        Roles in research, evidence, and program work. These are the titles I search under. If a role looks close, write
-        to me anyway.
-      </p>
-      <dl class="roles">
-        <div>
-          <dt>Behavioral and decision science</dt>
-          <dd>Behavioral scientist, applied behavioral scientist, decision scientist, behavioral insights researcher</dd>
-        </div>
-        <div>
-          <dt>Research and insights</dt>
-          <dd>Research scientist, social scientist, insights researcher, consumer insights researcher, human-AI interaction researcher, quantitative UX researcher</dd>
-        </div>
-        <div>
-          <dt>Health and patient research</dt>
-          <dd>Health services researcher, behavioral health researcher, patient insights researcher, outcomes researcher, implementation scientist</dd>
-        </div>
-        <div>
-          <dt>Research program management and operations</dt>
-          <dd>Research program manager, scientific program manager, research operations manager, research portfolio manager</dd>
-        </div>
-        <div>
-          <dt>Evaluation and policy</dt>
-          <dd>Evaluation scientist, program evaluator, policy researcher, research analyst</dd>
-        </div>
-        <div>
-          <dt>People and organizational research</dt>
-          <dd>People scientist, people analytics researcher, organizational researcher, employee experience researcher</dd>
-        </div>
-        <div>
-          <dt>Higher education and institutional research</dt>
-          <dd>Institutional research analyst, student success analyst, assessment and data analyst</dd>
-        </div>
-        <div>
-          <dt>Learning and training</dt>
-          <dd>Learning scientist, learning and development program manager, training program manager</dd>
-        </div>
-        <div>
-          <dt>Consulting</dt>
-          <dd>Behavioral science consultant, research consultant, human capital consultant</dd>
-        </div>
-      </dl>
+      <p class="intro">Roles in research, evidence, and program work. These are the titles I search under. If a role looks close, write to me anyway.</p>
+      <ul class="roles">
+        <li>Behavioral scientist</li>
+        <li>Decision scientist</li>
+        <li>Research scientist</li>
+        <li>Human-AI interaction researcher</li>
+        <li>Quantitative UX researcher</li>
+        <li>Behavioral insights researcher</li>
+        <li>Patient insights researcher</li>
+        <li>Evaluation scientist</li>
+        <li>Research program manager</li>
+      </ul>
 
       <dl class="kinds">
         <div>
@@ -111,8 +81,8 @@ import { href } from '../utils/url';
         <div>
           <dt>Conversations</dt>
           <dd>
-            Questions about my papers, my data, or how people behave around technology. I am also glad to talk about
-            where a skill of mine might fit a problem you have.
+            Questions about my papers, my data, or how people behave around technology. Or just say hi. I am glad to
+            hear what you are working on, or to talk about where a skill of mine might fit a problem you have.
           </dd>
         </div>
       </dl>
@@ -137,10 +107,9 @@ import { href } from '../utils/url';
   .open h2 { margin: 0 0 1.25rem; }
   .kind { margin: 0 0 0.4rem; font-size: 1.15rem; font-weight: 600; }
   .intro { margin: 0 0 1.25rem; max-width: 40rem; color: var(--muted); line-height: 1.5; }
-  .roles { margin: 0 0 2.5rem; display: grid; gap: 1.1rem 3rem; max-width: 60rem; }
-  @media (min-width: 760px) { .roles { grid-template-columns: 1fr 1fr; } }
-  .roles dt { color: var(--ink); font-size: 1.05rem; font-weight: 600; }
-  .roles dd { font-size: 1rem; line-height: 1.5; color: var(--muted); }
+  .roles { margin: 0 0 2.5rem; padding: 0; list-style: none; display: grid; gap: 0.6rem 2rem; max-width: 60rem; }
+  @media (min-width: 760px) { .roles { grid-template-columns: 1fr 1fr 1fr; } }
+  .roles li { font-size: 1.05rem; line-height: 1.4; color: var(--ink); padding-left: 0.9rem; border-left: 2px solid var(--coral); }
   .kinds { margin: 0; display: grid; gap: 1.5rem; max-width: 46rem; }
   .kinds dt { color: var(--ink); font-size: 1.15rem; font-weight: 600; }
   .kinds dd { font-size: 1.05rem; line-height: 1.5; color: var(--muted); }
