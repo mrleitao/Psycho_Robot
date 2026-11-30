@@ -46,22 +46,74 @@ import { href } from '../utils/url';
 
     <section class="section open">
       <h2>What I am open to</h2>
-      <dl class="kinds">
+
+      <h3 class="kind">Roles</h3>
+      <p class="intro">
+        Roles in research, evidence, and program work. These are the titles I search under. If a role looks close, write
+        to me anyway.
+      </p>
+      <dl class="roles">
         <div>
-          <dt>Roles</dt>
-          <dd>Behavioral science, decision science, human-AI interaction research, and research program management.</dd>
+          <dt>Behavioral and decision science</dt>
+          <dd>Behavioral scientist, applied behavioral scientist, decision scientist, behavioral insights researcher</dd>
         </div>
         <div>
+          <dt>Research and insights</dt>
+          <dd>Research scientist, social scientist, insights researcher, consumer insights researcher, human-AI interaction researcher, quantitative UX researcher</dd>
+        </div>
+        <div>
+          <dt>Health and patient research</dt>
+          <dd>Health services researcher, behavioral health researcher, patient insights researcher, outcomes researcher, implementation scientist</dd>
+        </div>
+        <div>
+          <dt>Research program management and operations</dt>
+          <dd>Research program manager, scientific program manager, research operations manager, research portfolio manager</dd>
+        </div>
+        <div>
+          <dt>Evaluation and policy</dt>
+          <dd>Evaluation scientist, program evaluator, policy researcher, research analyst</dd>
+        </div>
+        <div>
+          <dt>People and organizational research</dt>
+          <dd>People scientist, people analytics researcher, organizational researcher, employee experience researcher</dd>
+        </div>
+        <div>
+          <dt>Higher education and institutional research</dt>
+          <dd>Institutional research analyst, student success analyst, assessment and data analyst</dd>
+        </div>
+        <div>
+          <dt>Learning and training</dt>
+          <dd>Learning scientist, learning and development program manager, training program manager</dd>
+        </div>
+        <div>
+          <dt>Consulting</dt>
+          <dd>Behavioral science consultant, research consultant, human capital consultant</dd>
+        </div>
+      </dl>
+
+      <dl class="kinds">
+        <div>
           <dt>Collaborations</dt>
-          <dd>Studies on how people trust AI, use their phones, and make decisions, from design through analysis.</dd>
+          <dd>
+            Research with academic, industry, health, education, and public-sector partners on how people think, decide,
+            and act. That includes new studies, secondary analyses of existing data, papers, grants, and open-science
+            projects.
+          </dd>
         </div>
         <div>
           <dt>Consultations</dt>
-          <dd>Study design, analysis plans, and explaining results so that decision makers can act on them.</dd>
+          <dd>
+            For businesses, labs, and institutions: study and survey design, power analysis, statistical analysis, data
+            cleaning and dashboards, program evaluation, evaluating AI tools and their output, and plain-language
+            reports. If any of my skills could help you, ask.
+          </dd>
         </div>
         <div>
           <dt>Conversations</dt>
-          <dd>Questions about my papers, my data, or how people behave around technology.</dd>
+          <dd>
+            Questions about my papers, my data, or how people behave around technology. I am also glad to talk about
+            where a skill of mine might fit a problem you have.
+          </dd>
         </div>
       </dl>
       <p class="cvline">Looking for the full record? <a href={href('/cv/')}>Read the CV/Resume</a>.</p>
@@ -83,8 +135,13 @@ import { href } from '../utils/url';
   dd { margin: 0.1rem 0 0; font-size: 1.35rem; }
   dd.hint { font-size: 1rem; margin-top: 0.2rem; }
   .open h2 { margin: 0 0 1.25rem; }
-  .kinds { margin: 0; display: grid; gap: 1.25rem 3rem; max-width: 52rem; }
-  @media (min-width: 760px) { .kinds { grid-template-columns: 1fr 1fr; } }
+  .kind { margin: 0 0 0.4rem; font-size: 1.15rem; font-weight: 600; }
+  .intro { margin: 0 0 1.25rem; max-width: 40rem; color: var(--muted); line-height: 1.5; }
+  .roles { margin: 0 0 2.5rem; display: grid; gap: 1.1rem 3rem; max-width: 60rem; }
+  @media (min-width: 760px) { .roles { grid-template-columns: 1fr 1fr; } }
+  .roles dt { color: var(--ink); font-size: 1.05rem; font-weight: 600; }
+  .roles dd { font-size: 1rem; line-height: 1.5; color: var(--muted); }
+  .kinds { margin: 0; display: grid; gap: 1.5rem; max-width: 46rem; }
   .kinds dt { color: var(--ink); font-size: 1.15rem; font-weight: 600; }
   .kinds dd { font-size: 1.05rem; line-height: 1.5; color: var(--muted); }
   .cvline { margin: 1.75rem 0 0; color: var(--muted); }
