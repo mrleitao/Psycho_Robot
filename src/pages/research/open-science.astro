@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import { href } from '../../utils/url';
+
+const talks = [
+  {
+    title: 'R From Scratch',
+    blurb: 'A presentation on how to learn the basics of R, with answers to frequently asked questions about getting started.',
+    url: 'https://osf.io/7wdsu/',
+    label: 'Slides and materials on OSF',
+  },
+  {
+    title: 'Power Analysis',
+    blurb: 'A workshop on how to design a study that can adequately find an expected effect, covering sample size and statistical power.',
+    url: 'https://osf.io/3whb2/?view_only=89b7bea377404fc095227fe3bac8c44d',
+    label: 'Slides and materials on OSF',
+  },
+];
+---
+
+<Base title="Open science talks and materials" description="Two talks with slides and materials on OSF: R From Scratch and Power Analysis.">
+  <div class="wrap">
+    <header class="page-head">
+      <div class="head-copy">
+        <h1>Open science talks and materials</h1>
+        <p class="lede">I share what I teach. Each talk below has its slides and materials on the Open Science Framework.</p>
+      </div>
+    </header>
+
+    <ul class="talks">
+      {talks.map((t) => (
+        <li>
+          <h2>{t.title}</h2>
+          <p>{t.blurb}</p>
+          <p><a href={t.url}>{t.label}</a></p>
+        </li>
+      ))}
+    </ul>
+
+    <p class="small muted back"><a href={href('/research/')}>Back to Research</a></p>
+  </div>
+</Base>
+
+<style>
+  .talks { list-style: none; padding: 0; margin: 0 0 2rem; max-width: 40rem; display: grid; gap: 1.75rem; }
+  .talks h2 { margin: 0 0 0.35rem; }
+  .talks p { margin: 0 0 0.4rem; }
+  .back { margin-top: 2rem; }
+</style>

@@ -1,0 +1,42 @@
+---
+import Base from '../../layouts/Base.astro';
+import { href } from '../../utils/url';
+
+// Paste the YouTube address of the recording here to show the video link.
+const VIDEO_URL = '';
+---
+
+<Base title="Dissertation defense" description="Mechanisms of Trust in Medical AI (versus Doctors): six preregistered experiments with more than 3,000 participants. Georgetown University, defended 2024.">
+  <div class="wrap">
+    <header class="page-head">
+      <div class="head-copy">
+        <h1>Dissertation defense</h1>
+        <p class="lede">
+          Why do people trust an AI medical recommendation differently from the same advice given by a doctor? My dissertation
+          tested this in six preregistered experiments with more than 3,000 participants.
+        </p>
+      </div>
+    </header>
+
+    <div class="body">
+      <h2>Mechanisms of Trust in Medical AI (versus Doctors)</h2>
+      <p>
+        Georgetown University, Department of Psychology. I defended on July 9, 2024, and graduated in July 2024.{VIDEO_URL ? ' The recording covers trust and distrust in healthcare AI compared with doctors.' : ''}
+      </p>
+      {VIDEO_URL ? (
+        <p><a class="watch" href={VIDEO_URL}>Watch the defense recording</a></p>
+      ) : null}
+      <p>
+        The full program of studies, with methods, data, and results, is on the
+        <a href={href('/projects/trust-in-medical-ai/')}>Trust in medical AI</a> project page.
+      </p>
+      <p class="small muted back"><a href={href('/research/')}>Back to Research</a></p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .body { max-width: 40rem; padding-bottom: 2rem; }
+  .watch { font-weight: 600; }
+  .back { margin-top: 2rem; }
+</style>

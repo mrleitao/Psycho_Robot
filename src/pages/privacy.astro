@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Privacy" description="What this site collects about visitors, which is anonymous page-view counts, and how to reach me with questions.">
+  <div class="wrap">
+    <header class="page-head">
+      <div class="head-copy">
+        <h1>Privacy</h1>
+        <p class="lede">This site counts page views. It does not use advertising, tracking cookies, or embedded third-party content.</p>
+      </div>
+    </header>
+
+    <div class="prose">
+      <h2>Who is responsible</h2>
+      <p>Matthew R. Leitao runs this site. Questions about privacy go to <a href="mailto:mrleitao@me.com">mrleitao@me.com</a>.</p>
+
+      <h2>What the site collects</h2>
+      <p>
+        I use Cloudflare Web Analytics to count visits. It records which pages are opened, the referring site, the country, and the
+        browser and device type. It does not use cookies or local storage, and it does not build profiles of individual visitors or follow
+        them across other sites.
+      </p>
+      <p>
+        The site is hosted on GitHub Pages. GitHub, like any host, may log technical details of a request, such as the IP address, the
+        page requested, and the time. I do not receive those logs. GitHub explains how it handles them in
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its privacy statement</a>.
+      </p>
+
+      <h2>What the site does not do</h2>
+      <ul>
+        <li>It does not set advertising or tracking cookies.</li>
+        <li>It does not load fonts, videos, or embedded content from other companies. Fonts and animations are served from this site. The only outside code is the Cloudflare analytics script described above.</li>
+        <li>It does not have accounts, forms, or comments, so it collects no personal details from visitors.</li>
+      </ul>
+
+      <h2>Email</h2>
+      <p>If you write to me, I use your message and address only to reply. I delete them when the conversation is done, unless a record is needed for a reason such as a collaboration or a job application.</p>
+
+      <h2>Links to other sites</h2>
+      <p>This site links to services such as OSF, GitHub, LinkedIn, and YouTube. Each has its own privacy practices, which apply once you follow a link.</p>
+
+      <h2>Your rights</h2>
+      <p>You can ask me what I hold about you, ask me to correct or delete it, or object to how I use it. Email me and I will respond. If you are in the European Union or the United Kingdom, you can also complain to your local data protection authority.</p>
+
+      <h2>Changes</h2>
+      <p>I will update this page if the site changes what it collects. Last updated December 1, 2026.</p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .prose { max-width: 40rem; padding-bottom: 2rem; }
+  .prose h2 { margin-top: 2rem; }
+  .prose ul { padding-left: 1.2rem; }
+</style>
