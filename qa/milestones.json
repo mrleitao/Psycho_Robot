@@ -1,0 +1,127 @@
+{
+  "source": "https://mrleitao.github.io/Psycho_Robot/cv/",
+  "accessed": "2026-11-30",
+  "display_note": "Equal spacing per milestone, not calendar duration. University-start labels follow user instructions. Beyond is an aspirational closing point.",
+  "events": [
+    {
+      "date": "2013",
+      "label": "Research begins",
+      "detail": "UC Riverside",
+      "source_section": "Research experience: African American Experience Lab, Aug 2013–Apr 2014"
+    },
+    {
+      "date": "2014",
+      "label": "Research fellow",
+      "detail": "Chancellor · UCR",
+      "source_section": "Fellowships and grants: Chancellor's Research Fellowship, UC Riverside, Jun 2014–Jun 2015"
+    },
+    {
+      "date": "2015",
+      "label": "B.A. Psychology",
+      "detail": "UC Riverside",
+      "source_section": "Education: B.A., Psychology, graduated Jun 2015"
+    },
+    {
+      "date": "2017",
+      "label": "Start at CSUN",
+      "detail": "Graduate studies",
+      "source_section": "User-specified milestone: 2017; CV lists graduate research beginning Jun 2017"
+    },
+    {
+      "date": "2018",
+      "label": "Data analyst",
+      "detail": "CSUN",
+      "source_section": "Professional experience: Data analyst, May 2018–Aug 2019"
+    },
+    {
+      "date": "2018",
+      "label": "Research grant",
+      "detail": "CSUN",
+      "source_section": "Fellowships and grants: Creative Endeavors Grant, California State University, Northridge, 2018"
+    },
+    {
+      "date": "2019",
+      "label": "M.A. Psychology",
+      "detail": "CSUN",
+      "source_section": "Education: M.A., General Experimental Psychology, graduated May 2019"
+    },
+    {
+      "date": "2019",
+      "label": "Quant. award",
+      "detail": "Donald Butler",
+      "source_section": "Honors and awards: Donald Butler Quantitative Research Award, Psychology Department, CSUN, 2019"
+    },
+    {
+      "date": "Late 2019",
+      "label": "Start at Georgetown",
+      "detail": "Doctoral studies",
+      "source_section": "User-specified milestone: end of 2019. CV lists graduate research beginning May 2019; visible date follows the user’s requested university-start milestone."
+    },
+    {
+      "date": "2020",
+      "label": "First paper",
+      "detail": "Smartphone review",
+      "source_section": "Publications: earliest published paper listed is Kushlev & Leitao (2020), The effects of smartphones on well-being: Theoretical integration and research agenda. This marker means earliest publication listed in the CV, not independently verified first-ever publication."
+    },
+    {
+      "date": "2021",
+      "label": "Public policy",
+      "detail": "MPP · Georgetown",
+      "source_section": "Education: Master of Public Policy, graduated May 2021"
+    },
+    {
+      "date": "2021",
+      "label": "IR fellowship",
+      "detail": "Georgetown",
+      "source_section": "Professional experience: Institutional research fellow, Office of Assessment and Decision Support, Georgetown University, 2021"
+    },
+    {
+      "date": "2021",
+      "label": "Grant panel",
+      "detail": "SPSP grant",
+      "source_section": "Fellowships and grants: Inside the Grant Panel Grant, Society for Personality and Social Psychology, 2021. User referred to Behind the Grant Panel; visible label is shortened to Grant panel."
+    },
+    {
+      "date": "2022",
+      "label": "Open science",
+      "detail": "Co-founder · GU",
+      "source_section": "Service and open science: Cofounder and administrator, Georgetown Initiative for Open Science, Spring 2022–Summer 2024."
+    },
+    {
+      "date": "2023",
+      "label": "Teaching award",
+      "detail": "Georgetown",
+      "source_section": "Honors and awards: Graduate Student Teaching Award, 2023"
+    },
+    {
+      "date": "2023",
+      "label": "Summer fellow",
+      "detail": "SISPP · Ohio",
+      "source_section": "Honors and awards: Fellow, Summer Institute in Social and Personality Psychology, Ohio State, 2023."
+    },
+    {
+      "date": "2024",
+      "label": "Ph.D. Psychology",
+      "detail": "Georgetown",
+      "source_section": "Education: Ph.D., Psychology, graduated Jul 2024"
+    },
+    {
+      "date": "Late 2024",
+      "label": "Start at NIH",
+      "detail": "NHGRI postdoc",
+      "source_section": "User requests end of 2024; CV gives Oct 2024 as start of NHGRI IRTA postdoctoral appointment."
+    },
+    {
+      "date": "2026",
+      "label": "NIH postdoc",
+      "detail": "Completed",
+      "source_section": "Academic positions: NHGRI IRTA postdoctoral researcher, Oct 2024–Oct 2026; completion year derived from listed end date."
+    },
+    {
+      "date": "Beyond",
+      "label": "To the next adventure",
+      "detail": "",
+      "source_section": "User-requested forward-looking closing marker, not a dated credential or claimed achievement."
+    }
+  ]
+}

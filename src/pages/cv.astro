@@ -2,6 +2,7 @@
 import { execSync } from 'node:child_process';
 import Base from '../layouts/Base.astro';
 import { href } from '../utils/url';
+import TimelineBand from '../components/TimelineBand.astro';
 import cv from '../data/cv/cv.json';
 import pubs from '../data/cv/publications.json';
 import resume from '../data/cv/resume.json';
@@ -51,17 +52,23 @@ const sections = order.map((id) =>
 ---
 
 <Base title="CV/Resume" description="Matthew Leitao's CV and resume: positions, education, publications, teaching, presentations and skills, kept up to date.">
+  <section class="cv-hero">
+    <TimelineBand />
+    <div class="wrap">
+      <header class="page-head">
+        <div class="head-copy">
+          <h1>CV/Resume</h1>
+          <p class="offer">Data-driven decisions, backed by a thorough understanding of behavior.</p>
+          <p class="meta small muted">
+            Updated {fmtDate(updated)}.
+            <a class="print" href={href('/Matthew_Leitao_Resume.pdf')}>Download resume (PDF)</a>
+            <a class="print" href={href('/Matthew_Leitao_CV.pdf')}>Download full CV (PDF)</a>
+          </p>
+        </div>
+      </header>
+    </div>
+  </section>
   <div class="wrap">
-    <header class="page-head">
-      <h1>CV/Resume</h1>
-      <p class="offer">Data-driven decisions, backed by a thorough understanding of behavior.</p>
-      <p class="meta small muted">
-        Updated {fmtDate(updated)}.
-        <a class="print" href={href('/Matthew_Leitao_Resume.pdf')}>Download resume (PDF)</a>
-        <a class="print" href={href('/Matthew_Leitao_CV.pdf')}>Download full CV (PDF)</a>
-      </p>
-    </header>
-
     <div class="layout">
       <nav class="index" aria-label="CV/Resume sections">
         <ul>
@@ -233,6 +240,10 @@ const sections = order.map((id) =>
 </script>
 
 <style>
+  .cv-hero { position: relative; isolation: isolate; overflow: hidden; min-height: clamp(460px, 44vw, 560px); padding-bottom: 70px; }
+  .head-copy { position: relative; isolation: isolate; max-width: 34rem; }
+  .head-copy::before { content: ''; position: absolute; inset: -40px -40px; z-index: -1; background: radial-gradient(ellipse at center, var(--paper) 40%, transparent 74%); opacity: 0.85; pointer-events: none; }
+  @media (max-width: 900px) { .cv-hero { min-height: 0; padding-bottom: 560px; } }
   .offer {
     margin: 0.6rem 0 0;
     max-width: 34rem;
