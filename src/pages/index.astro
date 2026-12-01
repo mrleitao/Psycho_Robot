@@ -139,6 +139,40 @@ const asks = [
   </div>
 
   <div class="wrap">
+    <section class="section about" aria-labelledby="about-h">
+      <h2 id="about-h">About me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+        <p>
+          I have a PhD in psychology from Georgetown and a master's in public policy. I study how people trust,
+          interpret, and make decisions with AI, especially in health. At the National Human Genome Research Institute,
+          I studied how people read AI-generated health information, how uncertainty changes trust, and how virtual
+          reality can fit into clinical research.
+        </p>
+        <p>
+          I build the study, analyze the data in R, and explain the result in plain words. I have led teams of up to 15
+          and managed six concurrent projects. The skills and selected work below show what I did on each piece.
+        </p>
+        </div>
+        <figure class="portrait">
+          <img src={href('/images/matthew-desk.webp')} width="1200" height="800" alt="Illustration of Matthew Leitao at his desk, smiling, with a computer, a coffee mug, and a stack of books" loading="lazy" decoding="async" />
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section class="section how" aria-labelledby="how-h">
+      <h2 id="how-h">How I work</h2>
+      <ol class="steps">
+        <li><h3>Register the question</h3><p>I write the hypotheses and the analysis plan before I see the data.</p></li>
+        <li><h3>Show every data point</h3><p>Charts show the people, not only the averages, with an interval on every estimate.</p></li>
+        <li><h3>Report what the data support</h3><p>Nulls and limits go in the main text. If a result is exploratory, I say so.</p></li>
+      </ol>
+    </section>
+  </div>
+
+  <div class="wrap">
     <section class="section" aria-labelledby="do-title">
       <h2 id="do-title">What I do</h2>
       <ul class="cards">
@@ -176,7 +210,7 @@ const asks = [
   <section class="band flag" aria-labelledby="flag-h">
     <div class="wrap">
       <h2 id="flag-h">Selected work, and my part in each</h2>
-      <p class="band-sub">Each opens to the full analysis, with the numbers behind every figure.</p>
+      <p class="band-sub">More projects, with their own figures and numbers, are on the way. For now, here is the finished case study.</p>
       <figure class="strip lead" id="strip" aria-label="Trust ratings from 188 adults: a doctor was trusted more than an AI chatbot">
         <figcaption class="s-title">Would you trust them with your health?</figcaption>
         {rows.map((r, ri) => (
@@ -193,56 +227,10 @@ const asks = [
         <div class="s-axis"><span>0 no trust</span><span>10 complete trust</span></div>
         <p class="s-note">From my dissertation: each dot is one adult in Study 1, and the line marks the average.</p>
       </figure>
-      <ul class="flag-list">
-        {flagship.map((c) => (
-          <li style={`--c:${toneVar[c.tone]}`}>
-            <a href={href(c.slug)}>
-              <span class="big">{c.stat}</span>
-              <span class="lab">{c.statLabel}</span>
-              <strong class="t">{c.title}</strong>
-              {c.role && <span class="role">My role: {c.role}</span>}
-              <span class="meta">{c.status}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-      <p class="next"><a href={href('/research/')}>All ten papers</a> · <a href={href('/projects/')}>All projects</a></p>
+      <p class="next"><a href={href('/projects/trust-in-medical-ai/')}>Read the full case study</a> · <a href={href('/research/')}>All ten papers</a> · <a href={href('/projects/')}>All projects</a></p>
     </div>
   </section>
 
-  <div class="wrap">
-    <section class="section how" aria-labelledby="how-h">
-      <h2 id="how-h">How I work</h2>
-      <ol class="steps">
-        <li><h3>Register the question</h3><p>I write the hypotheses and the analysis plan before I see the data.</p></li>
-        <li><h3>Show every data point</h3><p>Charts show the people, not only the averages, with an interval on every estimate.</p></li>
-        <li><h3>Report what the data support</h3><p>Nulls and limits go in the main text. If a result is exploratory, I say so.</p></li>
-      </ol>
-    </section>
-  </div>
-
-  <div class="wrap">
-    <section class="section about" aria-labelledby="about-h">
-      <h2 id="about-h">About me</h2>
-      <div class="about-grid">
-        <div class="about-text">
-        <p>
-          I have a PhD in psychology from Georgetown and a master's in public policy. I study how people trust,
-          interpret, and make decisions with AI, especially in health. At the National Human Genome Research Institute,
-          I studied how people read AI-generated health information, how uncertainty changes trust, and how virtual
-          reality can fit into clinical research.
-        </p>
-        <p>
-          I build the study, analyze the data in R, and explain the result in plain words. I have led teams of up to 15
-          and managed six concurrent projects. The skills and selected work above show what I did on each piece.
-        </p>
-        </div>
-        <figure class="portrait">
-          <img src={href('/images/matthew-desk.webp')} width="1200" height="800" alt="Illustration of Matthew Leitao at his desk, smiling, with a computer, a coffee mug, and a stack of books" loading="lazy" decoding="async" />
-        </figure>
-      </div>
-    </section>
-  </div>
 
   <section class="band gapband" aria-labelledby="gap-title">
     <div class="wrap">
