@@ -2,8 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import { href } from '../../utils/url';
 
-// Paste the YouTube address of the recording here to show the video link.
-const VIDEO_URL = '';
+// The video loads only after the visitor presses play, so YouTube sets nothing until then.
+const VIDEO_URL = 'https://youtu.be/Job_2FsNE50';
+const VIDEO_ID = 'Job_2FsNE50';
 ---
 
 <Base title="Dissertation defense" description="Mechanisms of Trust in Medical AI (versus Doctors): six preregistered experiments with more than 3,000 participants. Georgetown University, defended 2024.">
@@ -23,9 +24,10 @@ const VIDEO_URL = '';
       <p>
         Georgetown University, Department of Psychology. I defended on July 9, 2024, and graduated in July 2024.{VIDEO_URL ? ' The recording covers trust and distrust in healthcare AI compared with doctors.' : ''}
       </p>
-      {VIDEO_URL ? (
-        <p><a class="watch" href={VIDEO_URL}>Watch the defense recording</a></p>
-      ) : null}
+      <div class="video" data-id={VIDEO_ID}>
+        <button type="button" class="play">Play the defense recording</button>
+        <p class="small muted">Pressing play loads the video from YouTube, which then applies its own privacy practices. Or <a href={VIDEO_URL}>watch it on YouTube</a>.</p>
+      </div>
       <p>
         The full program of studies, with methods, data, and results, is on the
         <a href={href('/projects/trust-in-medical-ai/')}>Trust in medical AI</a> project page.
@@ -37,6 +39,24 @@ const VIDEO_URL = '';
 
 <style>
   .body { max-width: 40rem; padding-bottom: 2rem; }
-  .watch { font-weight: 600; }
+  .video { margin: 1.5rem 0; }
+  .play { font: inherit; font-weight: 600; padding: 0.9rem 1.4rem; border: 1px solid var(--ink); border-radius: 6px; background: var(--paper); color: var(--ink); cursor: pointer; min-height: 44px; }
+  .play:hover, .play:focus-visible { background: var(--ink); color: var(--paper); }
+  .video iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; }
   .back { margin-top: 2rem; }
 </style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.video').forEach((box) => {
+    const btn = box.querySelector('.play');
+    btn?.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.id}?autoplay=1&rel=0`;
+      f.title = 'Dissertation defense recording';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      box.querySelector('p')?.before(f);
+      btn.remove();
+    });
+  });
+</script>
