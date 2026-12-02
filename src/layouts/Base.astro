@@ -75,6 +75,10 @@ const favicon =
           <a href={href('/research/dissertation-defense/')}>Dissertation defense</a>.
           <a href={href('/privacy/')}>Privacy</a>.
         </p>
+        <p class="small muted credit">
+          This site is part of my work. I designed it, wrote every page, and built its charts and animations with Astro.
+          It runs without cookies and loads no ads.
+        </p>
       </div>
     </footer>
     <!-- Cloudflare Web Analytics -->
@@ -149,5 +153,9 @@ const favicon =
 
   .site-footer p {
     margin: 0;
+  }
+
+  .site-footer .credit {
+    margin-top: 0.6rem;
   }
 </style>
