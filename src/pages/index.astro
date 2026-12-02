@@ -138,8 +138,9 @@ const asks = [
     </details>
   </div>
 
-  <div class="wrap">
-    <section class="section about" aria-labelledby="about-h">
+  <section class="band about-band" aria-labelledby="about-h">
+    <div class="wrap">
+    <section class="section about">
       <h2 id="about-h">About me</h2>
       <div class="about-grid">
         <div class="about-text">
@@ -159,7 +160,8 @@ const asks = [
         </figure>
       </div>
     </section>
-  </div>
+    </div>
+  </section>
 
   <div class="wrap">
     <section class="section how" aria-labelledby="how-h">
@@ -345,6 +347,8 @@ const asks = [
   .count td:nth-child(2) { font-variant-numeric: tabular-nums; }
   .band { --bg: var(--wash); background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); padding: clamp(32px, 5vw, 56px) 0; margin-top: clamp(32px, 5vw, 56px); }
   .band.flag { --bg: var(--paper); }
+  .band.about-band { margin-top: clamp(32px, 5vw, 56px); }
+  .band.about-band .section { padding-top: 0; margin-top: 0; }
   .band.contact { margin-bottom: 0; }
   :global(.site-footer) { margin-top: 0; }
   .band-sub { color: var(--muted); max-width: 60ch; margin: 0.6rem 0 1.4rem; }
